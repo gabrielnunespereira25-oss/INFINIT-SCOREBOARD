@@ -1,1 +1,8 @@
+# Nome da pasta de dados do plugin THE-INFINIT-MARKET-CLANS.
+market-plugin-folder: TheInfinitMarket
 
+# Atualização do placar em ticks. 40 = 2 segundos.
+refresh-ticks: 40
+
+# Limite mostrado no campo Online. 0 usa o limite configurado no servidor.
+server-limit-override: 0

@@ -1,1 +1,7 @@
-
+name: INFINITScoreboard
+version: 1.0.0
+main: com.theinfinit.scoreboard.InfinitScoreboard
+api-version: '1.21'
+author: THE INFINIT
+description: Sidebar do INFINIT SMP integrada ao TheInfinitMarket.
+softdepend: [TheInfinitMarket]

@@ -1,1 +1,32 @@
+name: Build INFINIT-SCOREBOARD
 
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Compilar
+        run: mvn -B clean package
+      - name: Publicar JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: INFINIT-SCOREBOARD-1.0.0
+          path: target/INFINIT-SCOREBOARD-1.0.0.jar
+          if-no-files-found: error
